@@ -72,8 +72,13 @@ export function iniciarAgenda() {
     if (!validar()) return;
     const mensaje = partes().map((x) => (typeof x === 'string' ? x : x.v)).join('');
     const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
-    const ventana = window.open(url, '_blank');
-    if (ventana) ventana.opener = null;
+    // En el celular se abre la app directo: el navegador de Instagram suele bloquear las pestañas nuevas.
+    if (matchMedia('(pointer: coarse)').matches) {
+      location.href = url;
+    } else {
+      const ventana = window.open(url, '_blank');
+      if (ventana) ventana.opener = null;
+    }
     const a = Object.assign(document.createElement('a'), { href: url, target: '_blank', rel: 'noopener', textContent: 'abrilo desde acá' });
     aviso.replaceChildren('Tu mensaje está listo en WhatsApp. Si no se abrió, ', a, '.');
   });

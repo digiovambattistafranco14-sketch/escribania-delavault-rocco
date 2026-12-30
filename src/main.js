@@ -78,3 +78,8 @@ document.addEventListener('click', (e) => {
   else destino.scrollIntoView();
   history.replaceState(null, '', a.getAttribute('href'));
 });
+
+// El botón flotante no tapa el formulario.
+const flotante = document.querySelector('#flotante');
+new IntersectionObserver(([e]) => flotante.toggleAttribute('data-oculto', e.isIntersecting), { rootMargin: '0px 0px -20% 0px' })
+  .observe(document.querySelector('#formulario'));

@@ -13,7 +13,7 @@ npm run build    # genera dist/, listo para subir a cualquier hosting
 | WhatsApp del formulario, horario y feriados | `src/datos.js` |
 | Textos, dirección, teléfonos y correo | `index.html` (los datos de contacto se repiten, incluido el bloque JSON-LD) |
 | Colores y tipografías | variables al inicio de `src/estilos/sitio.css` |
-| Fotos | `public/palacio-municipal.webp` (portada) y `public/protocolos.webp` |
+| Fotos | `public/palacio-municipal.webp` (portada), `public/palacio-municipal-celular.webp` (portada en el celular) y `public/protocolos.webp` |
 
 Al publicar, poner la URL completa del dominio en `og:image` (`index.html`).
 
