@@ -15,6 +15,8 @@ npm run build    # genera dist/, listo para subir a cualquier hosting
 | Colores y tipografías | variables al inicio de `src/estilos/sitio.css` |
 | Fotos | `public/palacio-municipal.webp` (portada), `public/palacio-municipal-celular.webp` (portada en el celular) y `public/protocolos.webp` |
 
-Al publicar, poner la URL completa del dominio en `og:image` (`index.html`).
+Publicada en https://digiovambattistafranco14-sketch.github.io/escribania-delavault-rocco/ con GitHub Pages, desde la rama `gh-pages` (es el build con `--base=/escribania-delavault-rocco/` y `noindex`, para que Google no la muestre mientras es una muestra).
+
+Al pasar a un dominio propio, cambiar la dirección de `og:image` en `index.html`.
 
 La foto de portada es de Danielsantiago9128 en [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palacio_Municipal_de_La_Plata_11..JPG), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es), convertida a WebP. El crédito al pie de la página es obligatorio mientras se use.
